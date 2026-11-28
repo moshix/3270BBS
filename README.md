@@ -73,10 +73,6 @@ You only need:
 | Includes its own 3270 client in browser          | :white_check_mark: |
 | Virtual sessions mgmt with F23/F24               | :white_check_mark: |
 | Discussion groups                                | :white_check_mark: |
-| NJE client and server, including VM NOTES        | :white_check_mark: |
-| A full BASIC interpreter inside the BBS!         | :white_check_mark: |
-| A S/360 assembler quality learing environment    | :white_check_mark: |
-| Federation                                       | :white_check_mark: |
 | Conferences and conference mgmt by moderators    | :white_check_mark: |
 | Moderators can ban users from conferences        | :white_check_mark: |
 | Messages                                         | :white_check_mark: |
@@ -105,7 +101,7 @@ You only need:
 | Support Sqlite3 and Postgres                     | :white_check_mark: |
 | Print by PDF to email                            | :white_check_mark: |
 | internal finger daemon                           | :white_check_mark: |
-| Built-in INFOCOM games and interpreter           | :white_check_mark: |
+| Infocom, flappy bird, Space invaders, Blackjack. | :white_check_mark: |
 
 
 <img src="infocomlist.png" width="430"> <img src="deadline.png" width="430">
@@ -416,4 +412,4 @@ By using this software, you agree to abide by any applicable local, national, or
 
 ---
 
-**Moshix, November  2026 - Reykjavík**
+**Moshix, December  2026 - Cutchogue**
